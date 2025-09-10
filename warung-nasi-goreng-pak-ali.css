@@ -1,0 +1,266 @@
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #ea580c;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 1rem 0;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1rem;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #fed7aa;
+}
+
+.nav-links button {
+  background-color: white; /* Background putih */
+  color: #ea580c; /* Teks oranye */
+  padding: 8px 16px;
+  border-radius: 20px; /* Bentuk membulat */
+  font-weight: bold;
+  font-size: 0.9rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-links button {
+  background-color: white; /* Background berubah menjadi oranye saat hover */
+  color: #ea580c; /* Teks berubah menjadi putih saat hover */
+}
+
+/* Main Content */
+.main-content {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.main-content .restaurant-header .star-rating {
+  direction: rtl;
+}
+
+.restaurant-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 2rem;
+}
+
+.restaurant-title h1 {
+  font-size: 2rem;
+  color: #2d3436;
+  margin-bottom: 0.5rem;
+}
+
+.restaurant-meta {
+  color: #636e72;
+  font-size: 1.1rem;
+}
+
+/* Section Styles */
+.section {
+  background: #fffffa;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.section h2 {
+  color: #2d3436;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+/* Grid Details */
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.detail-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #636e72;
+}
+
+/* Review Section */
+.review-list {
+  margin-top: 2rem;
+}
+
+.review-item {
+  border-bottom: 1px solid #dfe6e9;
+  padding: 1.5rem 0;
+}
+
+.review-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.reviewer-name {
+  font-weight: bold;
+  color: #2d3436;
+}
+
+.review-date {
+  color: #b2bec3;
+}
+
+.review-rating {
+  color: #ffd700;
+  margin-bottom: 0.5rem;
+}
+
+.review-text {
+  color: #636e72;
+  line-height: 1.6;
+}
+
+/* Review Form */
+.review-form {
+  background: #f9f9f9;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin-top: 2rem;
+}
+
+.review-form h3 {
+  color: #2d3436;
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #2d3436;
+}
+
+textarea#review {
+  width: 100%;
+  border: 1px solid #dfe6e9;
+  border-radius: 6px;
+  padding: 1rem;
+  font-size: 1rem;
+  resize: vertical;
+  min-height: 120px;
+  background: #ffffff;
+  color: #2d3436;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.1);
+  outline: none;
+}
+
+textarea#review:focus {
+  border-color: #ea580c;
+  box-shadow: 0 0 4px rgba(234, 88, 12, 0.4);
+}
+
+/* Star Input for Rating */
+/* .star-input {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.star-input i {
+  font-size: 1.5rem;
+  color: #dfe6e9;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.star-input i:hover,
+.star-input i.active {
+  color: #ffd700;
+} */
+.star-rating {
+  display: flex; /* Gunakan flexbox agar bintang berada dalam satu baris */
+  justify-content: flex-end;
+  flex-direction: row-reverse;
+  gap: 5px;
+  font-size: 30px;
+  unicode-bidi: bidi-override;
+}
+
+.star-rating input[type="radio"] {
+  display: none;
+}
+
+.star-rating label {
+  color: grey;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.star-rating input[type="radio"]:checked ~ label {
+  color: gold;
+}
+
+.star-rating input[type="radio"]:checked ~ label:hover,
+.star-rating label:hover {
+  color: gold;
+}
+
+.star-rating input[type="radio"]:checked + label {
+  color: gold;
+}
+
+/* Submit Button */
+.submit-btn {
+  background: #ea580c;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.submit-btn:hover {
+  background: #d4510a;
+}

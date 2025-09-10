@@ -1,0 +1,157 @@
+/* General Styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* Header */
+.navbar {
+  background-color: #ea580c;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.logo {
+  color: white;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #fed7aa;
+}
+
+.nav-links button {
+  background-color: white; /* Background putih */
+  color: #ea580c; /* Teks oranye */
+  padding: 8px 16px;
+  border-radius: 20px; /* Bentuk membulat */
+  font-weight: bold;
+  font-size: 0.9rem;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-links button {
+  background-color: white; /* Background berubah menjadi oranye saat hover */
+  color: #ea580c; /* Teks berubah menjadi putih saat hover */
+}
+/* Hero Section */
+.hero {
+  text-align: center;
+}
+
+.hero-image {
+  width: 100%;
+  height: auto; /* Menjaga aspek rasio gambar */
+  object-fit: cover; /* Menjaga gambar memenuhi area */
+}
+
+/* About Section */
+.about {
+  padding: 5rem;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.about p {
+  color: #555;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.brand {
+  display: flex; /* Mengatur elemen dalam satu baris */
+  align-items: center; /* Menyelaraskan secara vertikal */
+  justify-content: center;
+  gap: 1rem; /* Memberi jarak antar elemen */
+  padding: 1rem;
+}
+
+.brand h2 {
+  margin: 0; /* Hilangkan margin default dari heading */
+  font-size: 1.8rem; /* Sesuaikan ukuran font */
+  color: #333; /* Warna teks */
+}
+
+.brand img {
+  width: 50px; /* Sesuaikan ukuran logo */
+  height: 50px; /* Pastikan logo tetap proporsional */
+  object-fit: contain; /* Menjaga logo tidak terdistorsi */
+}
+
+/* Footer */
+.footer {
+  background-color: #1f2937;
+  color: white;
+  padding: 2rem;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+.footer-section h4 {
+  font-size: 1.125rem;
+  margin-bottom: 1rem;
+}
+
+.footer-section p,
+.footer-section ul {
+  color: #9ca3af;
+}
+
+.footer-section ul {
+  list-style: none;
+}
+
+.footer-section ul li {
+  margin-bottom: 0.5rem;
+}
+
+.social-links {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-links a {
+  color: #9ca3af;
+  text-decoration: none;
+}
+
+.social-links a:hover {
+  color: white;
+}

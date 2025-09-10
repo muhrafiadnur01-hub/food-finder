@@ -1,0 +1,99 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4a261; /* Warna latar belakang */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background-color: #e76f51; /* Warna kontainer utama */
+  border-radius: 15px;
+  padding: 20px;
+  width: 80%;
+  max-width: 900px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.logout {
+  font-size: 36px;
+  background-color: #e76f51;
+  position: relative;
+  left: 5rem;
+  bottom: 25rem;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.logout a {
+  color: white;
+}
+
+.judul {
+  color: white;
+  font-size: 36px;
+  bottom: 52rem;
+  position: absolute;
+}
+
+.daftar-warung {
+  color: white;
+  font-size: 36px;
+  margin-bottom: 20px;
+  text-align: center; /* Posisi judul berada di tengah atas tabel */
+  position: absolute;
+  padding-bottom: 24rem;
+}
+
+table {
+  margin: 0 auto; /* Untuk membuat tabel berada di tengah */
+  width: 70%;
+  border-collapse: collapse;
+  background-color: #f4a261; /* Warna tabel */
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+thead tr {
+  background-color: #e76f51; /* Warna header tabel */
+  color: white;
+}
+
+th,
+td {
+  padding: 15px;
+  text-align: left;
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #f8c8a9; /* Warna baris ganjil */
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f4a261; /* Warna baris genap */
+}
+
+a {
+  color: #264653; /* Warna teks link */
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button {
+  background-color: #e76f51;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background-color: #d1593a;
+}
